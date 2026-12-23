@@ -2,6 +2,16 @@
 
 An Android news reader built with Jetpack Compose, Hilt, and NewsAPI.org.
 
+## Tech stack
+
+- Kotlin, Gradle (Kotlin DSL), AGP
+- Jetpack Compose (Material 3) + Navigation Compose
+- Hilt + KSP (dependency injection)
+- Retrofit + OkHttp + Gson (networking)
+- Room (local storage)
+- Coil (image loading)
+- JUnit, MockWebServer, Kotlin Coroutines Test, Espresso, Compose UI Test (testing)
+
 ## NewsAPI key
 
 For local development, add this line to the root `local.properties` file:
